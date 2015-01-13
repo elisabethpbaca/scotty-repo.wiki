@@ -1,3 +1,3 @@
 * [[Home]]
-** [[Parts]]
-** [[Journal]]
+    * [[Parts]]
+    * [[Journal]]
