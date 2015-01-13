@@ -5,7 +5,7 @@ The scotty-repo holds the brains to the scotty autonomous Arduino robot
 # Timeline #
 HIP Program runs on the 2nd Tuesday of every month. Key dates below:
 
-1. 09/09/2014
+1. <strike>09/09/2014</strike>
 2. 10/14/2014
 3. 11/11/2014
 4. 12/09/2014
