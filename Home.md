@@ -16,6 +16,5 @@ HIP Program runs on the 2nd Tuesday of every month. Key dates below:
 9. 05/12/2015
 
 # Resources #
-[[Parts]]
-
+[[Parts]]  
 [[Journal]]
