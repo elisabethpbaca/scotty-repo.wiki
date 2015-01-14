@@ -7,6 +7,8 @@ Current parts total is $162.82, leaving $37.18 left for use.
 ## Secondary Parts ##
 [Voice Recognition Module](http://www.ebay.com/itm/Voice-Recognition-Module-V3-Arduino-Compatible-/271575353910?_trksid=p2054897.l4275) -- $25.98  
 [Wave Shield](http://www.adafruit.com/product/94) -- $35.85  
+    * [Tutorial for Wave Shield](http://www.adafruit.com/products/94#tutorials)
+    * [Tutorial for Stacking](http://www.adafruit.com/products/85#tutorials)
 [Ultrasonic Modules](http://www.amazon.com/SunFouder-Ultrasonic-Distance-Mega2560-Duemilanove/dp/B00E0NXTJW/ref=pd_sbs_e_1?ie=UTF8&refRID=1677Y6B8DE6Z11AGM8MB) -- $20.00  
 ## Future Parts ##
 [PIR Module](http://www.amazon.com/dp/B007XQRKD4/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=J1D4LK96U8KC&coliid=I3VR6XWUX8V58Y)  
