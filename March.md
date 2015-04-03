@@ -15,7 +15,7 @@
 # Needs #
 * motor control h bridge
 * lighter batter pack
-* SD card
+* <strike>SD card</strike>
 
 # Notes #
 Arduinos access SD cards using the cards SPI protocol. PCs, Macs, and most consumer devices use the 4-bit parallel SD protocol. A card that functions well on A PC or Mac may not work well on the Arduino.
