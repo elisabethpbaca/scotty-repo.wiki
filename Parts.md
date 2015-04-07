@@ -13,7 +13,7 @@ Current parts total is $173.51, leaving $26.49 left for use.
 * [Uno R3](http://www.microcenter.com/product/431997/Uno_R3_MainBoard) -- $10.69 (w/ tax)
 
 ## Future Parts ##
-[motors](https://www.youtube.com/watch?v=GKv7ViSvbRg)
+[motors](https://www.youtube.com/watch?v=GKv7ViSvbRg)  
 [PIR Module](http://www.amazon.com/dp/B007XQRKD4/ref=wl_it_dp_o_pC_nS_ttl?_encoding=UTF8&colid=J1D4LK96U8KC&coliid=I3VR6XWUX8V58Y)  
 [Wireless Transceiver](http://www.amazon.com/nRF24L01-Wireless-Transceiver-Arduino-Compatible/dp/B00E594ZX0/ref=pd_sim_indust_2?ie=UTF8&refRID=0NV4PB3QSRS7PSCV88XF)  
 [Camera Module](http://www.amazon.com/dp/B00AZWVZKW/ref=wl_it_dp_o_pd_nS_ttl?_encoding=UTF8&colid=J1D4LK96U8KC&coliid=I373SZU44MWE90)  
