@@ -4,7 +4,7 @@ Current parts total is $173.51, leaving $26.49 left for use.
 
 ## Initial Parts ##
 [Arduino Kit](http://www.sainsmart.com/sainsmart-uno-r3-sensor-shield-v5-4wd-mobile-car-l298n-hc-sr04-for-arduino-robot.html/) was used as the basis for Scotty. -- $80.99  
-[Video showing motors and helpful hints](https://www.youtube.com/watch?v=GKv7ViSvbRg)  
+[Video](https://www.youtube.com/watch?v=GKv7ViSvbRg) showing motors and helpful hints  
 ## Secondary Parts ##
 * [Voice Recognition Module](http://www.ebay.com/itm/Voice-Recognition-Module-V3-Arduino-Compatible-/271575353910?_trksid=p2054897.l4275) -- $25.98  
 * [Wave Shield](http://www.adafruit.com/product/94) -- $35.85  
