@@ -1,4 +1,3 @@
-Journal
 [Link](https://github.com/elisabethpbaca/scotty-repo/blob/master/Journal.docx) to journal in the repo  
 (9-9-14)  Ordered robot kit  
 (9-22-14) Received robot. Began construction. Problems with the small screws that hold it together.  
