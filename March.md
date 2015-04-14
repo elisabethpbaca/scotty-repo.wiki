@@ -1,6 +1,6 @@
 # Accomplished #
 * Finished soldering of wave shield. 
-* We stacked the circuit boards and insured they worked. 
+* We stacked the circuit boards and ensured they worked. 
 * Worked on [resume](https://github.com/elisabethpbaca/scotty-repo/blob/master/EmmaNapier.docx) too be submitted to Northrop. 
 * analyzed the problems that might occur with stacking the boards. 
 
