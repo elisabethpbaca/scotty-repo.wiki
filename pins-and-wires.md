@@ -1,4 +1,5 @@
 wheels 
+
      IN1     RF     PIN 7
      IN2     RB     PIN 5
      IN3     LF     PIN 4
